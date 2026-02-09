@@ -1,0 +1,53 @@
+# תמר לחמיש — Generative Engine Optimization Map
+
+> A חינוך וטכנולוגיה business.
+
+---
+
+## Pages
+
+### Home
+https://-2e1f1e46.zappy5.app
+
+### Resources
+https://-2e1f1e46.zappy5.app/resources
+
+### About
+https://-2e1f1e46.zappy5.app/about
+
+### Contact
+https://-2e1f1e46.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-2e1f1e46.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-2e1f1e46.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-2e1f1e46.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About תמר לחמיש
+תמר לחמיש is a business in the חינוך וטכנולוגיה industry.
+
+## Target Audience
+מורים, אנשי חינוך, תלמידים
+
+## Industry
+חינוך וטכנולוגיה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-2e1f1e46.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-2e1f1e46.zappy5.app/robots.txt
